@@ -115,9 +115,9 @@ export default {
     previewPlaceholders: true,  // Ø®Ø§Ø±Ø¬ ÙØ·Ø§Ù Ø§ÙØ¥ÙØªØ§Ø¬: ÙØ±Ø¨Ø¹Ø§Øª ØªÙØ¶ÙØ­ÙØ© ØªÙØ¸ÙØ± ÙÙØ§Ù ÙÙ Ø¥Ø¹ÙØ§Ù
 
     // (1) Popunder â ÙÙØ­ÙÙÙÙ ÙÙ <head> ÙÙÙ Ø§ÙØµÙØ­Ø§Øª (ÙÙØ¯ Popunder ÙØ§Ø­Ø¯ ÙÙØ· ÙÙ Ø§ÙØµÙØ­Ø©)
-    popunder: 'https://furydonkeypharmacy.com/fb/2f/89/fb2f8989e314bfcb9e43af9279bc8764.js',
+    popunder: 'https://aarems.org/1/bc4479d90f956c7fa3a9df3017d28277',
     // (2) Social Bar â ÙÙØ­ÙÙÙÙ ÙØ¨Ù </body> ÙÙÙ Ø§ÙØµÙØ­Ø§Øª (ÙÙØ¶Ø¹Ù Ø¹ÙÙ Ø§ÙØ´Ø§Ø´Ø© ÙÙØ¶Ø¨Ø· ÙÙ ÙÙØ­Ø© Adsterra)
-    socialBar: 'https://furydonkeypharmacy.com/18/64/41/186441bb7f2f197f63bf73d76ddbe77f.js',
+    socialBar: 'https://bancadeltempoidea.org/14/9a42c2ca938aa2ae2dc7ff1f618642b7',
     // (3) Smartlink â Ø£Ø²Ø±Ø§Ø± ÙÙ ØµÙØ­Ø§Øª Ø§ÙØ£Ø¹ÙØ§Ù ØªØ­ÙÙ Ø¯Ø§Ø¦ÙÙØ§ Ø´Ø§Ø±Ø© Â«Ø¥Ø¹ÙØ§ÙÂ» (Ø§ÙÙØµ ÙØ§Ø¨Ù ÙÙØªØ¹Ø¯ÙÙ)
     smartlink: {
       url: 'https://furydonkeypharmacy.com/iqut0w8bw?key=69584a4146cb7c907413ad719c7ee13b',
