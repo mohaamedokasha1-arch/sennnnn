@@ -120,23 +120,23 @@ export default {
     socialBar: 'https://bancadeltempoidea.org/14/9a42c2ca938aa2ae2dc7ff1f618642b7',
     // (3) Smartlink â Ø£Ø²Ø±Ø§Ø± ÙÙ ØµÙØ­Ø§Øª Ø§ÙØ£Ø¹ÙØ§Ù ØªØ­ÙÙ Ø¯Ø§Ø¦ÙÙØ§ Ø´Ø§Ø±Ø© Â«Ø¥Ø¹ÙØ§ÙÂ» (Ø§ÙÙØµ ÙØ§Ø¨Ù ÙÙØªØ¹Ø¯ÙÙ)
     smartlink: {
-      url: 'https://furydonkeypharmacy.com/iqut0w8bw?key=69584a4146cb7c907413ad719c7ee13b',
+      url: 'https://directyp.org/4/1fff4fd6a8f94dfec1a238c2e021bd1c',
       label: { ar: 'Ø¹Ø±Ø¶ Ø®Ø§Øµ ÙÙ Ø±Ø¹Ø§ØªÙØ§', en: 'Special offer from our sponsors' },
     },
     // (4) Native Banner â ÙØ±Ø© ÙØ§Ø­Ø¯Ø© ÙÙ Ø§ÙØµÙØ­Ø©
     native: {
-      key: '23913f60849b61bc6ff17ef5713c6de1',
-      src: 'https://furydonkeypharmacy.com/23913f60849b61bc6ff17ef5713c6de1/invoke.js',
+      key: '50aaffc7cea40e405bc9e25d0b0e4ec3',
+      src: 'https://bancadeltempoidea.org/21/50aaffc7cea40e405bc9e25d0b0e4ec3',
     },
     // (5) Ø§ÙØ¨Ø§ÙØ±Ø§Øª â Ø±Ø§Ø¨Ø· Ø§ÙØ³ÙØ±Ø¨Øª = bannerHost/<key>/invoke.js (Ø£Ù src Ø®Ø§Øµ Ø¯Ø§Ø®Ù Ø§ÙÙØ­Ø¯Ø© Ø¥Ù ØºÙÙØ±ØªÙ Adsterra)
     bannerHost: 'https://www.highrevenueformat.com',
     banners: {
-      '728x90': { key: 'b6c807e6e3b56e6f8395fd506b467d40', width: 728, height: 90 },
-      '468x60': { key: 'b49a596dd1a6d4a9ffd2eaa1af1705e7', width: 468, height: 60 },
-      '300x250': { key: '2484a04d5567d3f84d9597a071bebbcb', width: 300, height: 250 },
-      '320x50': { key: 'ebc19b97ac66b83da99442380827eb43', width: 320, height: 50 },
-      '160x600': { key: '1584a0ecd588f7264310be322045919c', width: 160, height: 600 },
-      '160x300': { key: 'b7a4e53393e7678312b1c6354fa57454', width: 160, height: 300 },
+      '728x90': { key: 'df2dd96c467d2aa709deb1ab6d966d4e', width: 728, height: 90, src: 'https://bancadeltempoidea.org/22/df2dd96c467d2aa709deb1ab6d966d4e' },
+      '468x60': { key: '', width: 468, height: 60 },
+      '300x250': { key: 'c9f4ac48b041e1fc8547033916f65811', width: 300, height: 250, src: 'https://bancadeltempoidea.org/22/c9f4ac48b041e1fc8547033916f65811' },
+      '320x50': { key: '', width: 320, height: 50 },
+      '160x600': { key: '', width: 160, height: 600 },
+      '160x300': { key: '', width: 160, height: 300 },
     },
     // (6) Ø£ÙÙ ØªØ¸ÙØ± ÙÙ ÙØ­Ø¯Ø©Ø (Ø§ÙÙÙØ¶Ø¹ â Ø§Ø³Ù Ø§ÙÙØ­Ø¯Ø©: ÙÙØ§Ø³ Ø¨Ø§ÙØ± Ø£Ù 'native' Ø£Ù 'smartlink')
     //     '' = Ø¥ÙÙØ§Ù Ø§ÙÙÙØ¶Ø¹. ÙØ§ ØªØ¶Ø¹ ÙÙØ³ Ø§ÙÙØ­Ø¯Ø© ÙÙ ÙÙØ¶Ø¹ÙÙ ÙØ¸ÙØ±Ø§Ù ÙÙ ØµÙØ­Ø© ÙØ§Ø­Ø¯Ø©.
