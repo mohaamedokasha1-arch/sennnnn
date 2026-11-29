@@ -20,7 +20,7 @@ import { WorkGrid, ReviewCard, ListCard } from '@/components/cards.jsx';
 import PosterImage from '@/components/PosterImage.jsx';
 
 // Dashboard edits must be visible on the homepage without a redeploy.
-export const dynamic = 'force-dynamic';
+export const dynamic = 'force-static';
 
 export const metadata = buildMetadata({
   title: 'اكتشف الأفلام والمسلسلات العربية والعالمية',
